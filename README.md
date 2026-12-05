@@ -1,5 +1,4 @@
 # Farming trial Google AI Pro
-### Big thanks to : BanXian
 
 ## Apa yang dikerjakan
 
@@ -254,3 +253,5 @@ skrip melewatinya sendiri.
   `android.app.ActivityThread`, dan lain-lain) memang harus tetap apa adanya.
 - Path di perangkat juga tetap (`/data/local/tmp/module_910.apk`,
   `/data/local/tmp/frida-server-<versi>`).
+
+  ### Big thanks to : BanXian
