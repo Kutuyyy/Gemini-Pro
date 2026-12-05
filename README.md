@@ -1,8 +1,5 @@
-# Tumpukan trial Google AI Pro
-
-> **Konvensi:** nama berkas, nama fungsi, dan bendera CLI memakai bahasa Inggris
-> (biar tidak aneh waktu dipanggil dari terminal). Komentar, pesan, dan dokumen ini
-> memakai bahasa Indonesia.
+# Farming trial Google AI Pro
+### Big thanks to : BanXian
 
 ## Apa yang dikerjakan
 
@@ -14,21 +11,22 @@ Play sekaligus.
 
 ## Cara pakai
 
-1. Jalankan emulator (sudah ROOT, Google One terpasang)
-2. Login ke akun Google target
-3. Dobel-klik **`run_trial_pro.bat`**
-4. **Skrip menampilkan semua perangkat yang online — tempel serial perangkat yang mau
+1. Jalankan emulator MuMu > Pilih Android 12
+2. Aktifkan Root + ADB > Developer Options > Enable Root > ADB debug > Enable Local connection
+3. Login ke play store menggunakan email googlenya > install google one
+4. Dobel-klik **`run_trial_pro.bat`**
+5. **Skrip menampilkan semua perangkat yang online — tempel serial perangkat yang mau
    dipakai** (contoh `127.0.0.1:16416`)
    ⚠ Kalau ada lebih dari satu perangkat online, serial **wajib** diisi; kalau tidak,
    skrip menolak jalan supaya tidak salah akun
-5. Periksa hasil pemindaian, pastikan tagihan hari ini US$0.00
-6. Tekan **[Langganan]** di emulator
-7. Muncul halaman konfirmasi akhir → tekan **[Langganan]** sekali lagi
-8. Tunggu "sedang diproses" selesai (**15 detik ini jangan putus jaringan**)
+6. Periksa hasil pemindaian, pastikan tagihan hari ini US$0.00
+7. Tekan **[Langganan]** di emulator
+8. Muncul halaman konfirmasi akhir → tekan **[Langganan]** sekali lagi
+9. Tunggu "sedang diproses" selesai (**15 detik ini jangan putus jaringan**)
 
 Kalau cuma mau lihat trial apa saja yang tersedia, dobel-klik `scan_only.bat`.
 
-Skrip **tidak pernah** menekan tombol langganan sendiri — dua kali tekan itu memang tugas Tuan.
+Skrip **tidak pernah** menekan tombol langganan sendiri — dua kali tekan itu memang kalian sendiri.
 
 Bendera CLI: `--serial`, `--scan`, `--list-devices`, `--skus`.
 
@@ -123,7 +121,7 @@ Kalau ditulis `len(phases) == 1`, hasilnya nol paket — sudah pernah kejadian.
 ## Struktur direktori
 
 ```
-免费区\
+Gemini-Pro\
   run_trial_pro.bat        program utama
   scan_only.bat            lihat trial saja, tidak buka kasir
   trial_pro.py             logika pemindaian + pembukaan kasir
@@ -138,12 +136,12 @@ Kalau ditulis `len(phases) == 1`, hasilnya nol paket — sudah pernah kejadian.
 
 ## Peta nama berkas
 
-| Nama sebelumnya | Nama sekarang |
-|---|---|
-| `开通Pro试用叠加.bat` (Cina) | `run_trial_pro.bat` |
-| `只扫描_不开单.bat` (Cina) | `scan_only.bat` |
-| `使用说明.md` (Cina) | `GUIDE.md` |
-| `pro_trials.py` | `trial_pro.py` |
+| Nama sekarang |
+|---|
+| `run_trial_pro.bat` |
+| `scan_only.bat` |
+| `GUIDE.md` |
+| `trial_pro.py` |
 | `_plan_a_lib\` | `_lib\` |
 | `_plan_a_lib\multiline_ultra.py` | `_lib\billing_bridge.py` |
 | `_plan_a_lib\plan_a_device.py` | `_lib\device.py` |
@@ -166,10 +164,10 @@ Bendera CLI lama tetap sama: `--serial`, `--scan`, `--list-devices`, `--skus`.
 
 ## Frida 17 dan jembatan Java
 
-Kalau muncul galat seperti:
+Kalau muncul error seperti:
 
 ```
-[X] Terjadi galat saat jalan: StateError: frida: {'type': 'error',
+[X] Terjadi error saat jalan: StateError: frida: {'type': 'error',
     'description': "ReferenceError: 'Java' is not defined",
     'stack': "... at boot (/script1.js:195:3)"}
 ```
